@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale:1.0">
+  <title>Projecto</title>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+  <header id="header"></header>
+    
+  <main>
+    <div class="section_intr">
+      <h2>Bienvenidos al Refugio Literario, tu rincón favorito.</h2>
+      <p>En nuestra librería encontrarás una cuidada selección de libros para todas las edades y gustos: desde los clásicos que marcaron época hasta las novedades más esperadas. Ya sea que busques sumergirte en una novela, descubrir un nuevo autor o regalar una historia inolvidable, estamos aquí para acompañarte en cada página.</p>
+    </div>
+
+    <div id="section_dir" class="section_dir"></div>
+
+    <div class="section_contact">
+      <div class="card_contact">
+        <h3 style="padding-top: 5px;" class="form_list">Envíanos un mensaje</h3>
+        <form action="#" method="POST">
+          <div class="form_list"><input placeholder="Nombre" type="text" id="name" name="name" required></div>
+          <div class="form_list"><input placeholder="Correo Electrónico" type="email" id="email" name="email" required></div>
+          <div class="form_list"><textarea id="message" name="message" rows="5" required></textarea></div>
+          <div class="button_container"><button class="button shrink" type="submit">Enviar Mensaje</button></div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer id="footer"></footer>
+
+  <script src="js/homepage.js"></script>
+</body>
+</html>

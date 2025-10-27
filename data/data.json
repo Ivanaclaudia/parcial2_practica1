@@ -1,0 +1,122 @@
+{
+  "nav_in":
+  [
+    {
+      "logo_url": "assets/book-closed-svgrepo-com.svg",
+      "imagen": "assets/nguyen-minh-kdEPAOo8N0w-unsplash.jpg",
+      "first_page": "templates/first_page.html",
+      "second_page": "templates/second_page.html",
+      "third_page": "templates/third_page.html",
+      "contact_page": "templates/contact_page.html",
+      "sucursales":"..", 
+      "envio": "..",
+      "pago": "..",
+      "preguntas": "..",
+      "legal": "..",
+      "appstore": "..",
+      "googleplay": ".."
+    }
+  ],
+  "nav":
+  [
+    {
+      "logo_url": "../assets/book-closed-svgrepo-com.svg",
+      "imagen": "../assets/nguyen-minh-kdEPAOo8N0w-unsplash.jpg",
+      "first_page": "../templates/first_page.html",
+      "second_page": "../templates/second_page.html",
+      "third_page": "../templates/third_page.html",
+      "contact_page": "../templates/contact_page.html",
+      "sucursales":"..", 
+      "envio": "..",
+      "pago": "..",
+      "preguntas": "..",
+      "legal": "..",
+      "appstore": "..",
+      "googleplay": ".."
+    }
+  ],
+  "homepage": 
+  [
+    {
+      "titulo":   "CATÁLOGO",
+      "href":     "templates/first_page.html",
+      "imagen":   "assets/mirza-polat-Tr2i92s8abc-unsplash.jpg"
+    },
+    {
+      "titulo":   "LIBROS ILUSTRADOS",
+      "href":     "templates/second_page.html",
+      "imagen":   "assets/micheile-henderson-VJ02sF30nog-unsplash.jpg"
+    },
+    {   
+      "titulo":   "LIBROS DE COLECCIÓN",
+      "href":     "templates/third_page.html",
+      "imagen":   "assets/trung-manh-cong-VpUfWrEUlZ4-unsplash.jpg"
+    }
+  ],
+  "first_page": 
+  [
+    {
+      "titulo":   "El Arte de la guerra",
+      "autor":    "Sun Tzu",
+      "imagen":   "https://covers.openlibrary.org/b/id/2296303-M.jpg"
+    },
+    {
+      "titulo":   "Las Ilustraciones de LuEthel Davis Ade",
+      "autor":    "William C. Ade",
+      "imagen":   "https://covers.openlibrary.org/b/id/1811576-M.jpg"
+    },
+    {
+      "titulo":   "La Campana de Cristal",
+      "autor":    "Sylvia Plath",
+      "imagen":   "https://covers.openlibrary.org/b/id/0000030050-M.jpg"
+    },
+    {
+      "titulo":   "Los Cinco Cerditos",
+      "autor":    "Agatha Christie",
+      "imagen":   "https://covers.openlibrary.org/b/id/3420-M.jpg"
+    },
+    {
+      "titulo":   "Arte de Oga Kazuo",
+      "autor":    "Oga Kazuo",
+      "imagen":   "https://covers.openlibrary.org/b/id/13215170-M.jpg"
+    }
+  ],
+  "second_page": 
+  [
+    {
+      "titulo":   "William C. Ade",
+      "autor":    "Las Ilustraciones de LuEthel Davis Ade",
+      "href":     "../templates/first_page.html",
+      "imagen":   "../assets/art-institute-of-chicago-EurDG6UyhIA-unsplash.jpg"
+    },
+    {
+      "titulo":   "Arte de Oga Kazuo",
+      "autor":    "Oga Kazuo",
+      "href":     "../templates/first_page.html",
+      "imagen":   "../assets/the-cleveland-museum-of-art-iH360kxXMc4-unsplash.jpg"
+    }
+  ],
+  "third_page": 
+  [
+    {
+      "titulo":     "Van Gogh",
+      "autor":      "Steven Naifeh & Gregory White Smith",
+      "descripcion":"Biografía ilustrada del pintor holandés Vincent van Gogh, con detalles de su vida, su arte y su legado.",
+      "imagen":     "../assets/trung-manh-cong-pr7-fsWzge4-unsplash.jpg"
+    },
+    {
+      "titulo":     "Lo que el viento se llevó",
+      "autor":      "Margaret Mitchell",
+      "descripcion":"Novela histórica y romántica ambientada durante la Guerra Civil de EE.UU., centrada en la vida de Scarlett OHara.",
+      "imagen":     "../assets/trung-manh-cong-3Ujvv1ql-8Y-unsplash.jpg"
+    }
+  ],
+  "contact_page": 
+  [
+    {
+      "logo_insta": "../assets/instagram-svgrepo-com.svg",  "url_insta": "..",
+      "logo_face":  "../assets/facebook-svgrepo-com.svg",   "url_face": "..",
+      "logo_yt":    "../assets/youtube-svgrepo-com.svg",    "url_yt": ".."
+    }
+  ]
+}
